@@ -1,13 +1,18 @@
-<article class="card">
-  <h2 class="card-title"><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h2>
-  <p class="card-date">{{ include.post.date | date: site.minima.date_format }}</p>
-  <p class="card-excerpt">{{ include.post.excerpt | strip_html | strip }}</p>
-  <a class="card-link" href="{{ include.post.url | relative_url }}" aria-label="Read the post: {{ include.post.title | escape }}">Read the post →</a>
-  {%- if include.post.tags.size > 0 -%}
-  <ul class="tag-list">
-    {%- for tag in include.post.tags -%}
-    <li>{{ tag | escape }}</li>
-    {%- endfor -%}
-  </ul>
+<article class="card{% if include.image and include.post.image %} has-image{% endif %}">
+  <div class="card-body">
+    <h2 class="card-title"><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h2>
+    <p class="card-date">{{ include.post.date | date: site.minima.date_format }}</p>
+    <p class="card-excerpt">{{ include.post.excerpt | strip_html | strip }}</p>
+    <a class="card-link" href="{{ include.post.url | relative_url }}" aria-label="Read the post: {{ include.post.title | escape }}">Read the post →</a>
+    {%- if include.post.tags.size > 0 -%}
+    <ul class="tag-list">
+      {%- for tag in include.post.tags -%}
+      <li>{{ tag | escape }}</li>
+      {%- endfor -%}
+    </ul>
+    {%- endif -%}
+  </div>
+  {%- if include.image and include.post.image -%}
+  <img class="card-image" src="{{ include.post.image | relative_url }}" alt="" loading="lazy">
   {%- endif -%}
 </article>
