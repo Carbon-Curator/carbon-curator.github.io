@@ -198,3 +198,9 @@ object-fit: cover;
 margin: 0;
 color: $grey-color;
 }
+
+@include media-query($on-palm) {
+  .featured-post .card.has-image {
+    grid-template-columns: 1fr;
+  }
+}
