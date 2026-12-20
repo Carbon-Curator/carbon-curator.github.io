@@ -6,6 +6,9 @@ excerpt: AI is moving faster than most can keep up. The principles and laws we c
 tags: [Ethics and trust]
 
 ---
+![A Close-up of a green printed circuit board with traces and solder points.](/assets/images/blickpixel-circuit-board-453758_1920.jpg)
+
+*Photo by [blickpixel](https://pixabay.com/users/blickpixel-52945/){:target="_blank" rel="noopener noreferrer"} on [Pixabay](https://pixabay.com/photos/board-electronics-computer-453758/){:target="_blank" rel="noopener noreferrer"}*
 
 > “Picture it. Nineteenth-century man with his horses, dogs, carts, slow motion. Then, in the twentieth century, speed up your camera. Books cut shorter. Condensations. Digests, Tabloids. Everything boils down to the gag, the snap ending.”
 >
