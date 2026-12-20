@@ -4,3 +4,5 @@ theme: minima
 lang: en-GB
 plugins:
   - jekyll-feed
+minima:
+  date_format: "%-d %B %Y"
