@@ -8,15 +8,15 @@ layout: default
   {%- assign latest = site.posts.first -%}
   {%- if latest -%}
     <div class="featured-post">
-      {%- include post-card.html post=latest -%}
+      {%- include post-card.html post=latest image=true -%}
     </div>
   {%- endif -%}
 
   {%- if site.posts.size > 1 -%}
     <div class="card-row">
-      {%- for post in site.posts offset: 1 limit: 6 -%}
-        {%- include post-card.html post=post -%}
-      {%- endfor -%}
+{%- for post in site.posts offset: 1 limit: 6 -%}
+  {%- include post-card.html post=post -%}
+{%- endfor -%}
     </div>
   {%- endif -%}
 </div>
