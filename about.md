@@ -5,6 +5,7 @@ permalink: /about/
 ---
 >“Hi gang!” enthused the computer. “This is getting real sociable isn’t it?”
 >Douglas Adams, The Hitchhikers Guide to the Galaxy, 1979
+
 Carbon Curator is a blog space written by a qualified knowledge worker (me) with a sceptical interest in generative AI technologies. I have a CILIP chartership, a Master’s in Library and Information Management, and a PGCert in Clinical Data Science. I work in the healthcare sector in the UK. 
 This space will document experiments, learning, thoughts and reflections, and evaluations concerning generative AI in the world of knowledge and library science. 
 All thoughts are my own, and not those of my employer, CILIP, or professional colleagues.
