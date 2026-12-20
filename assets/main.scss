@@ -1,0 +1,22 @@
+---
+---
+
+// Colours: charcoal, off-white, sage
+$background-color: #1c1f1e;
+$text-color:       #e9e6df;
+$brand-color:      #9fbf9a;
+$grey-color:       #b4b9b1;
+$grey-color-light: #3a403d;
+$grey-color-dark:  #e9e6df;
+
+// Spacing and reading comfort
+$spacing-unit:     36px;
+$base-line-height: 1.6;
+$content-width:    860px;
+
+@import "minima";
+
+// Fixes that must come after the import
+a:visited {
+  color: $brand-color;
+}
