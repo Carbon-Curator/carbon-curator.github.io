@@ -2,10 +2,23 @@
   <div class="wrapper">
     <div class="header-bar">
       <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-      <nav class="header-links" aria-label="Main">
-        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-      </nav>
+      <div class="header-right">
+        <nav class="header-links" aria-label="Main">
+          <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+        </nav>
+        <span class="visit-count">Views <span id="visit-total">–</span></span>
+      </div>
     </div>
   </div>
 </header>
+<script>
+  fetch('https://carbon-curator.goatcounter.com/counter/TOTAL.json')
+    .then(function (response) { return response.ok ? response.json() : null; })
+    .then(function (data) {
+      if (data && data.count) {
+        document.getElementById('visit-total').textContent = data.count;
+      }
+    })
+    .catch(function () {});
+</script>
