@@ -2,6 +2,9 @@
 layout: post
 title: "Principles"
 date: 2026-12-20
+excerpt: AI is moving faster than most can keep up. The principles and laws we choose to follow move far slower. Intellectual property, accountability, transparency, reproducibility, quality, equity, accuracy, security. These principles and more remain a constant in a changing world.
+
+
 ---
 
 > “Picture it. Nineteenth-century man with his horses, dogs, carts, slow motion. Then, in the twentieth century, speed up your camera. Books cut shorter. Condensations. Digests, Tabloids. Everything boils down to the gag, the snap ending.”
