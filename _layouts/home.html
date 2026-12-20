@@ -1,0 +1,22 @@
+---
+layout: default
+---
+
+<div class="home">
+  {{ content }}
+
+  {%- assign latest = site.posts.first -%}
+  {%- if latest -%}
+    <div class="featured-post">
+      {%- include post-card.html post=latest -%}
+    </div>
+  {%- endif -%}
+
+  {%- if site.posts.size > 1 -%}
+    <div class="card-row">
+      {%- for post in site.posts offset: 1 limit: 6 -%}
+        {%- include post-card.html post=post -%}
+      {%- endfor -%}
+    </div>
+  {%- endif -%}
+</div>
