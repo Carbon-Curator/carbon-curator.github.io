@@ -55,3 +55,7 @@ I will write most of my blog posts in a word processing artefact in the Claude a
 I have a long, long list of topics to cover, with no plans to stick to a schedule or a time frame. Topics like AI and search, sustainability and balancing token costs, sovereignty, geopolitics and AI.
 
 And throughout that, I will highlight why we need librarians and information and knowledge workers more than ever, in an ever-expanding world of information, disinformation, and inequalities.
+
+>“School is shortened, discipline relaxed, philosophies, histories, languages dropped, English and spelling gradually neglected, finally almost completely ignored. Life is immediate, the job counts, pleasure lies all about after work. Why learn anything save pressing buttons, pulling switches, fitting nuts and bolts?”
+>
+>Ray Bradbury, *Fahrenheit 451*, 1953
