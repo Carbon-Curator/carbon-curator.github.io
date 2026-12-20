@@ -33,3 +33,25 @@ font-size: 12px;
 color: $grey-color;
 justify-content: flex-end;
 }
+
+.post-list-heading, .rss-subscribe {
+  display: none;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.header-links {
+  display: flex;
+  gap: 22px;
+}
+
+.header-links a {
+  color: $text-color;
+}
+
+
+  
