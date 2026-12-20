@@ -39,19 +39,36 @@ justify-content: flex-end;
 }
 
 .header-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+display: flex;
+align-items: center;
+justify-content: space-between;
   flex-wrap: wrap;
 }
 .header-links {
-  display: flex;
-  gap: 22px;
+display: flex;
+gap: 22px;
 }
 
 .header-links a {
-  color: $text-color;
+color: $text-color;
 }
 
+.header-right {
+display: flex;
+align-items: center;
+gap: 22px;
+flex-wrap: wrap;
+}
 
-  
+.visit-count {
+border: 1px solid $brand-color;
+border-radius: 8px;
+padding: 4px 12px;
+font-size: 14px;
+color: $grey-color;
+}
+
+#visit-total {
+font-weight: 700;
+color: $brand-color;
+}
