@@ -171,6 +171,11 @@ font-size: 22px;
 color: $text-color;
 }
 
+@include media-query($on-palm) {
+  .archive-item {
+    grid-template-columns: 1fr;
+  }
+}
 .archive-excerpt {
 margin: 0;
 color: $grey-color;
