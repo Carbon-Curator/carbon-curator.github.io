@@ -17,6 +17,10 @@ $content-width:    860px;
 
 @import "minima";
 
+blockquote {
+letter-spacing: 0;
+}
+
 // Fixes that must come after the import
 a:visited {
   color: $brand-color;
